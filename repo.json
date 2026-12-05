@@ -1,30 +1,16 @@
 {
  "name": "我的影视仓",
- "repos": [
-  {
-   "name": "摸鱼 · 104 源",
-   "url": "https://github.tbap.top/https://raw.githubusercontent.com/Alianbye/tvbox/main/config.json"
-  },
-  {
-   "name": "潇洒 · 115 源",
-   "url": "https://github.tbap.top/https://raw.githubusercontent.com/Alianbye/tvbox/main/sun-local.json"
-  },
-  {
-   "name": "饭太硬 · 50 源",
-   "url": "https://github.tbap.top/https://raw.githubusercontent.com/Alianbye/tvbox/main/fan-local.json"
-  }
- ],
  "urls": [
   {
-   "name": "摸鱼 · 104 源",
+   "name": "摸鱼 104",
    "url": "https://github.tbap.top/https://raw.githubusercontent.com/Alianbye/tvbox/main/config.json"
   },
   {
-   "name": "潇洒 · 115 源",
+   "name": "潇洒 115",
    "url": "https://github.tbap.top/https://raw.githubusercontent.com/Alianbye/tvbox/main/sun-local.json"
   },
   {
-   "name": "饭太硬 · 50 源",
+   "name": "饭太硬 50",
    "url": "https://github.tbap.top/https://raw.githubusercontent.com/Alianbye/tvbox/main/fan-local.json"
   }
  ]
